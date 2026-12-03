@@ -1,0 +1,17 @@
+{
+  "source": "User-provided Comet metric summary, not full epoch history",
+  "experiment_url": "https://www.comet.com/nekitmakarov190/asvspoof2019-lcnn-3/5b0d155348a74b04ae2da9593883db66",
+  "best_dev_eer_percent": 0.5881231767361247,
+  "best_dev_eer_step": 114227,
+  "last_dev_eer_percent": 0.7495906369503171,
+  "best_dev_loss": 0.010000554900378454,
+  "best_dev_loss_step": 114227,
+  "best_dev_accuracy": 0.9973031717919819,
+  "best_dev_accuracy_step": 120573,
+  "last_dev_accuracy": 0.9962566414426018,
+  "last_dev_loss": 0.013672811845811116,
+  "last_train_loss": 0.0035338329035619455,
+  "last_learning_rate": 3.75e-05,
+  "duration_seconds": 7699,
+  "note": "Best accuracy and best EER are from different steps. Checkpoint association unverified."
+}

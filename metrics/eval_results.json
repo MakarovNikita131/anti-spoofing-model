@@ -1,0 +1,65 @@
+{
+  "dataset": "ASVspoof 2019 LA eval",
+  "trials": 71237,
+  "bonafide_trials": 7355,
+  "spoof_trials": 63882,
+  "score_direction": "higher = bonafide",
+  "eer_percent": 6.393189337810997,
+  "eval_eer_threshold": 0.99988806,
+  "threshold_note": "Computed on eval for EER reporting; not a deployment threshold selected on dev.",
+  "checkpoint_provenance": "Not verified: supplied weights and scores have not been cross-checked by inference.",
+  "per_attack": {
+    "A07": {
+      "spoof_trials": 4914,
+      "eer_percent": 0.22749275298561497
+    },
+    "A08": {
+      "spoof_trials": 4914,
+      "eer_percent": 6.658295628384003
+    },
+    "A09": {
+      "spoof_trials": 4914,
+      "eer_percent": 0.040744309948932654
+    },
+    "A10": {
+      "spoof_trials": 4914,
+      "eer_percent": 0.38367189624837483
+    },
+    "A11": {
+      "spoof_trials": 4914,
+      "eer_percent": 0.18674844303668234
+    },
+    "A12": {
+      "spoof_trials": 4914,
+      "eer_percent": 0.14600413308774968
+    },
+    "A13": {
+      "spoof_trials": 4914,
+      "eer_percent": 0.4244162061973075
+    },
+    "A14": {
+      "spoof_trials": 4914,
+      "eer_percent": 0.3666987895403939
+    },
+    "A15": {
+      "spoof_trials": 4914,
+      "eer_percent": 0.20372154974466328
+    },
+    "A16": {
+      "spoof_trials": 4914,
+      "eer_percent": 0.5059048260951727
+    },
+    "A17": {
+      "spoof_trials": 4914,
+      "eer_percent": 13.252075743578123
+    },
+    "A18": {
+      "spoof_trials": 4914,
+      "eer_percent": 16.324872096456055
+    },
+    "A19": {
+      "spoof_trials": 4914,
+      "eer_percent": 4.359641164535794
+    }
+  }
+}

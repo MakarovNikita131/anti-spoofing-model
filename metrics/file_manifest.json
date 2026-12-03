@@ -1,0 +1,10 @@
+{
+  "weights/best_lcnn.pth": {
+    "bytes": 3481654,
+    "sha256": "7d40294f408cbf497a4e8df5ae0cc804a4cce589aa330ceb4d0c04a6836042aa"
+  },
+  "predictions/eval_scores.csv": {
+    "bytes": 1807798,
+    "sha256": "b9fd4c22189194c994cf2a5f7cab6f534d1a051e3eed8b89dff1f252d8e675df"
+  }
+}
